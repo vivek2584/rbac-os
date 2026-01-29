@@ -1,0 +1,10 @@
+{
+  "role": "intern",
+  "folders": [
+    { "path": "/workspace/docs", "permission": "read" },
+    { "path": "/workspace/code", "permission": "none" }
+  ],
+  "internet": {
+    "allow": ["google.com", "stackoverflow.com"]
+  }
+}
